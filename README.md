@@ -43,3 +43,7 @@ All colours are set in the block at the top of `html/styles.scss`. Copy one row 
 | D. Charcoal bar + UvA red accents | `#BC0031` | `#2B2B2B` | `#FFFFFF` | `#faf2f4` |
 | E. Minimal white bar + navy | `#1F4E79` | `#FFFFFF` | `#222222` | `#f2f5f9` |
 | F. Teal (Marvin Schmitt's default) | `#1A7F86` | `#1A7F86` | `#FFFFFF` | `#edf6f7` |
+
+## Co-author network
+
+The Co-authors section at the bottom of the Research page is built automatically from the `coauthors` field of every entry in `papers/working.yml`, `papers/wip.yml` and `papers/publications.yml`. Write names the same way each time (for example always `V. Sarafidis`) so the same person isn't counted twice. The chart is drawn by `html/coauthors.js` using D3 (`html/d3.min.js`, bundled so the site doesn't depend on an outside server).
