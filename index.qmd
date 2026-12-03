@@ -1,6 +1,10 @@
 ---
 pagetitle: "Artūras Juodis"
 listing:
+  - id: working
+    contents: papers/working.yml
+    template: _paper.ejs
+    sort: false
   - id: recent
     contents: papers/publications.yml
     template: _paper.ejs
@@ -21,6 +25,11 @@ I am an Associate Professor of Econometrics at the [Amsterdam School of Economic
 - Associate Editor, *Journal of Business and Economic Statistics* (since 2022)
 - Coordinator of the International Panel Data Conferences (since 2025): [IPDC 2027](https://ipdc2027.unican.es/) in Santander, Spain, and IPDC 2028 in Lugano, Switzerland
 - Co-organizer of the annual [UvA–KU Leuven panel data econometrics workshop](https://sites.google.com/view/uva-kul-workshop-panel) (since 2026)
+:::
+
+# Working Papers
+
+::: {#working}
 :::
 
 # Recent Publications

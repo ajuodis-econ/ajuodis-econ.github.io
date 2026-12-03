@@ -17,13 +17,13 @@ To preview locally: install Quarto, then run `quarto preview` in this folder.
 | What | File |
 |---|---|
 | Name, title, photo, icon links (sidebar on every page) | `_profile-sidebar.qmd` |
-| Home page: intro, highlights, 5 most recent publications | `index.qmd` |
+| Home page: intro, highlights, working papers, 5 most recent publications | `index.qmd` |
 | Research page: all paper lists | `research.qmd` |
 | Working papers / work in progress / publications / other | `papers/*.yml` |
 | How a paper entry looks | `_paper.ejs` |
 | Colours, fonts, spacing | `html/styles.scss` |
 | Navbar, footer, site settings | `_quarto.yml` |
-| Teaching, service, CV pages | `teaching.qmd`, `service.qmd`, `cv.qmd` |
+| Service and CV pages | `service.qmd`, `cv.qmd` |
 
 ## Common edits
 
