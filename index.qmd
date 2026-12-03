@@ -1,23 +1,13 @@
 ---
 pagetitle: "Artūras Juodis"
 listing:
-  - id: working
-    contents: papers/working.yml
-    template: _paper.ejs
-    sort: false
-  - id: wip
-    contents: papers/wip.yml
-    template: _paper.ejs
-    sort: false
-  - id: publications
+  - id: recent
     contents: papers/publications.yml
     template: _paper.ejs
     sort: false
-  - id: other
-    contents: papers/other.yml
-    template: _paper.ejs
-    sort: false
+    max-items: 5
 ---
+
 
 ::: {.grid .stack-grid}
 
@@ -33,28 +23,13 @@ I am an Associate Professor of Econometrics at the [Amsterdam School of Economic
 - Co-organizer of the annual [UvA–KU Leuven panel data econometrics workshop](https://sites.google.com/view/uva-kul-workshop-panel) (since 2026)
 :::
 
-# Research
+# Recent Publications
 
-## Working Papers
-
-::: {#working}
+::: {#recent}
 :::
 
-## Work in Progress
-
-::: {#wip}
-:::
-
-## Publications
-
-Almost all of my publications are open access.
-
-::: {#publications}
-:::
-
-## Other Papers
-
-::: {#other}
+::: {.all-research}
+[All publications, working papers and work in progress →](research.qmd)
 :::
 
 :::

@@ -1,0 +1,54 @@
+---
+pagetitle: "Research | Artūras Juodis"
+listing:
+  - id: working
+    contents: papers/working.yml
+    template: _paper.ejs
+    sort: false
+  - id: wip
+    contents: papers/wip.yml
+    template: _paper.ejs
+    sort: false
+  - id: publications
+    contents: papers/publications.yml
+    template: _paper.ejs
+    sort: false
+  - id: other
+    contents: papers/other.yml
+    template: _paper.ejs
+    sort: false
+---
+
+::: {.grid .stack-grid}
+
+{{< include _profile-sidebar.qmd >}}
+
+::: {.g-col-12 .g-col-md-8 .main-col}
+
+# Research
+
+## Working Papers
+
+::: {#working}
+:::
+
+## Work in Progress
+
+::: {#wip}
+:::
+
+## Publications
+
+Almost all of my publications are open access.
+
+::: {#publications}
+:::
+
+## Other Papers
+
+::: {#other}
+:::
+
+:::
+
+:::

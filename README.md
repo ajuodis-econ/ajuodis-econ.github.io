@@ -17,7 +17,8 @@ To preview locally: install Quarto, then run `quarto preview` in this folder.
 | What | File |
 |---|---|
 | Name, title, photo, icon links (sidebar on every page) | `_profile-sidebar.qmd` |
-| Intro text, highlights, section order | `index.qmd` |
+| Home page: intro, highlights, 5 most recent publications | `index.qmd` |
+| Research page: all paper lists | `research.qmd` |
 | Working papers / work in progress / publications / other | `papers/*.yml` |
 | How a paper entry looks | `_paper.ejs` |
 | Colours, fonts, spacing | `html/styles.scss` |

@@ -21,7 +21,7 @@ website:
     pinned: true
     left:
       - text: "Research"
-        href: index.qmd
+        href: research.qmd
       - text: "Teaching"
         href: teaching.qmd
       - text: "Service"
