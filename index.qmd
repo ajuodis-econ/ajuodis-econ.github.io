@@ -27,6 +27,13 @@ I am an Associate Professor of Econometrics at the [Amsterdam School of Economic
 - Co-organizer of the annual [UvA–KU Leuven panel data econometrics workshop](https://sites.google.com/view/uva-kul-workshop-panel) (since 2026)
 :::
 
+# Upcoming Talks
+
+::: {.talks}
+- Encounters in Econometric Theory 2027, Geneva (keynote)
+- University of Bonn
+:::
+
 # Working Papers
 
 ::: {#working}
@@ -39,24 +46,6 @@ I am an Associate Professor of Econometrics at the [Amsterdam School of Economic
 
 ::: {.all-research}
 [All publications, working papers and work in progress →](research.qmd)
-:::
-
-# Talks
-
-<!-- Scheduled talks: uncomment the heading and add one line per talk, newest first. For example:
-## Upcoming
-- **March 2027** Seminar, University name
-- **May 2027** Conference name (City)
--->
-
-::: {.talks}
-- **2025** NESG (Leuven), TU Dortmund, University of Wisconsin–Madison
-- **2024** University of Amsterdam, University of Groningen, Advances in Econometrics Workshop (Oxford), IAAE (Thessaloniki), International Panel Data Conference (Orléans), Toronto Metropolitan University, University of Guelph, York University, Lund University, Aarhus University
-- **2023** IAAE (Oslo), International Panel Data Conference (Amsterdam), CESG (Hamilton)
-:::
-
-::: {.all-research}
-[Earlier talks are listed in my CV →](files/juodis_cv.pdf)
 :::
 
 :::
