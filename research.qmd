@@ -17,13 +17,6 @@ listing:
     contents: papers/other.yml
     template: _paper.ejs
     sort: false
-  - id: coauthors
-    contents:
-      - papers/working.yml
-      - papers/wip.yml
-      - papers/publications.yml
-    template: _coauthors.ejs
-    sort: false
 ---
 
 ::: {.grid .stack-grid}
@@ -54,11 +47,6 @@ Almost all of my publications are open access.
 ## Other Papers
 
 ::: {#other}
-:::
-
-## Co-authors
-
-::: {#coauthors}
 :::
 
 :::

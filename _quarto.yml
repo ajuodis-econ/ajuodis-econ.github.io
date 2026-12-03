@@ -7,8 +7,6 @@ project:
   output-dir: docs
   resources:
     - files/juodis_cv.pdf
-    - html/coauthors.js
-    - html/d3.min.js
 
 website:
   title: "Artūras Juodis"
