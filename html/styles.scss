@@ -1,0 +1,157 @@
+/*-- scss:defaults --*/
+
+// ---- Colour scheme: change these lines to switch schemes ----
+// Pick one $accent / $navbar-bg pair (see README for the options).
+$accent: #1F4E79;      // links, headings, buttons
+$navbar-bg: #1F3A5F;   // top bar
+$navbar-fg: #FFFFFF;   // top bar text
+$tint: #eef3f8;        // highlights box background
+// --------------------------------------------------------------
+$uva-red: $accent;
+$gray-text: #4a4a4a;
+$navbar-hl: $navbar-fg;
+
+$primary: $uva-red;
+$link-color: $uva-red;
+$link-hover-color: darken($uva-red, 12%);
+$body-color: #222222;
+
+$footer-bg: #ffffff;
+$footer-fg: #6c757d;
+
+$grid-body-width: 1000px;
+
+$font-family-sans-serif: "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
+$headings-font-weight: 600;
+
+/*-- scss:rules --*/
+
+@import url("https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap");
+
+// Navbar
+.navbar { box-shadow: none; border-bottom: 1px solid rgba(0,0,0,.08); }
+.navbar-brand, .navbar-title { font-weight: 600; letter-spacing: .01em; }
+.navbar .nav-link { font-weight: 500; }
+
+// Two-column layout: sidebar + main column
+.stack-grid { margin-top: 1.5rem; row-gap: 1.5rem; }
+
+.profile-sidebar {
+  text-align: center;
+  @media (min-width: 768px) {
+    position: sticky;
+    top: 5rem;
+    align-self: start;
+  }
+  p { margin-bottom: 0; }
+}
+.profile-photo {
+  width: 210px;
+  max-width: 70%;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+}
+.profile-name {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: .25rem;
+}
+.profile-affil {
+  color: $gray-text;
+  line-height: 1.45;
+  margin-bottom: .8rem;
+}
+.profile-icons {
+  font-size: 1.35rem;
+  p { display: flex; justify-content: center; gap: .9rem; }
+  a { color: $gray-text; }
+  a:hover { color: $uva-red; }
+}
+
+.main-col {
+  h1 {
+    font-size: 1.75rem;
+    margin-top: 2rem;
+    padding-bottom: .3rem;
+    border-bottom: 2px solid $uva-red;
+  }
+  h2 {
+    font-size: 1.25rem;
+    margin-top: 1.8rem;
+    color: $uva-red;
+  }
+  & > p:first-child, & > div:first-child p { margin-top: 0; }
+}
+
+.news {
+  background: $tint;
+  border-left: 3px solid $uva-red;
+  padding: .8rem 1rem .1rem 1rem;
+  margin: 1.2rem 0;
+  ul { padding-left: 1.1rem; }
+  li { margin-bottom: .35rem; }
+}
+
+// Paper entries
+.paper { margin-bottom: 1.35rem; }
+.paper p { margin-bottom: .1rem; }
+.paper-title { font-weight: 600; }
+.paper-title a { text-decoration: none; }
+.paper-title a:hover { text-decoration: underline; }
+.paper-coauthors, .paper-status { color: $gray-text; }
+.paper-links {
+  font-size: .9rem;
+  margin-top: .3rem;
+  a {
+    display: inline-block;
+    margin-right: .5rem;
+    padding: 0 .5rem;
+    border: 1px solid $uva-red;
+    border-radius: 3px;
+    text-decoration: none;
+  }
+  a:hover, a.active { background: $uva-red; color: #fff; }
+}
+.paper-panel {
+  margin-top: .5rem;
+  font-size: .95rem;
+}
+.paper-abstract {
+  border-left: 3px solid #e5e5e5;
+  padding-left: .8rem;
+  color: $gray-text;
+}
+.paper-bibtex {
+  position: relative;
+  .bib-code {
+    background: #f6f6f6; padding: .7rem 4rem .7rem .7rem; border-radius: 4px;
+    font-family: SFMono-Regular, Menlo, Consolas, monospace; font-size: .8rem;
+    span { display: block; white-space: pre-wrap; }
+    span + span:not(:last-child) { padding-left: 1.5em; }
+  }
+  .copy-bibtex {
+    position: absolute; top: .35rem; right: .35rem;
+    font-size: .75rem; border: 1px solid #ccc; background: #fff; border-radius: 3px; padding: 0 .4rem;
+  }
+}
+
+.cv-button { margin: .5rem 0 1rem 0; }
+
+// Footer (from Marvin Schmitt's template)
+.nav-footer {
+  align-items: flex-start;
+  flex-wrap: wrap;
+  border: 0 !important;
+  min-height: 3em;
+  .faux-block { display: block; padding-bottom: .4em; }
+  .nav-footer-left, .nav-footer-center, .nav-footer-right {
+    flex: 1 1 100%;
+    text-align: center;
+  }
+  @media (min-width: 768px) {
+    .nav-footer-left { flex: 1 1 33%; text-align: left; }
+    .nav-footer-center { flex: 1 1 33%; text-align: center; }
+    .nav-footer-right { flex: 1 1 33%; text-align: right; }
+  }
+}
+.footer-icons a { margin-left: .6rem; font-size: 1.1rem; }

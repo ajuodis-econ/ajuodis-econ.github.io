@@ -1,0 +1,55 @@
+<%
+// One entry per paper, styled like mello.github.io.
+// Note: Quarto uses lodash templates, where the equals tag outputs raw HTML and the minus tag escapes it.
+// Fields (all optional except title): path, coauthors, status, journal, details,
+// abstract, links [{text, href}], and for BibTeX: authors, year, volume, number, pages, doi.
+function esc(s) {
+  return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+}
+function bibtex(item) {
+  if (!item.authors || !item.year || !item.journal) return "";
+  const first = item.authors.split(" and ")[0].split(",")[0].replace(/[^A-Za-z]/g, "");
+  const word = item.title.split(/\s+/).find(w => w.length > 3) || "paper";
+  const key = first.toLowerCase() + item.year + word.toLowerCase().replace(/[^a-z]/g, "");
+  const lines = [
+    "@article{" + key + ",",
+    "  author  = {" + item.authors + "},",
+    "  title   = {" + item.title + "},",
+    "  journal = {" + item.journal + "},",
+    "  year    = {" + item.year + "},"
+  ];
+  if (item.volume) lines.push("  volume  = {" + item.volume + "},");
+  if (item.number) lines.push("  number  = {" + item.number + "},");
+  if (item.pages)  lines.push("  pages   = {" + item.pages + "},");
+  if (item.doi)    lines.push("  doi     = {" + item.doi + "},");
+  lines[lines.length - 1] = lines[lines.length - 1].replace(/,$/, "");
+  lines.push("}");
+  return lines.join("\n");
+}
+%>
+<div class="paper-list">
+<% for (const item of items) { %>
+<div class="paper" <%= metadataAttrs(item) %>>
+<p class="paper-title">
+<% if (item.path) { %><a href="<%- item.path %>"><%= item.title %></a><% } else { %><%= item.title %><% } %>
+</p>
+<% if (item.coauthors) { %><p class="paper-coauthors">(with <%= item.coauthors %>)</p><% } %>
+<% if (item.status || item.journal) { %>
+<p class="paper-status">
+<% if (item.status) { %><%= item.status %><% if (item.journal) { %>, <% } %><% } %><% if (item.journal) { %><em><%= item.journal %></em><% } %><% if (item.details) { %> <%= item.details %><% } %>
+</p>
+<% } %>
+<% const bib = bibtex(item); %>
+<% if (item.abstract || (item.links && item.links.length) || bib) { %>
+<div class="paper-links"><% if (item.abstract) { %><a class="paper-toggle" data-target="abs" href="#">Abstract</a><% } %><% if (item.links) { for (const l of item.links) { %><a href="<%- l.href %>"><%- l.text %></a><% } } %><% if (bib) { %><a class="paper-toggle" data-target="bib" href="#">Cite</a><% } %></div>
+<% } %>
+<% if (item.abstract) { %><div class="paper-abstract paper-panel" data-panel="abs" hidden><p><%= item.abstract %></p></div><% } %>
+<% if (bib) { %>
+<div class="paper-bibtex paper-panel" data-panel="bib" hidden>
+<button class="copy-bibtex" type="button">Copy</button>
+<div class="bib-code"><%= bib.split("\n").map(l => "<span>" + esc(l).replace(/@/g, "&#64;") + "</span>").join("") %></div>
+</div>
+<% } %>
+</div>
+<% } %>
+</div>

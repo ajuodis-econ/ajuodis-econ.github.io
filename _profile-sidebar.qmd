@@ -1,0 +1,24 @@
+::: {.g-col-12 .g-col-md-4 .profile-sidebar}
+
+![](img/profile.jpg){.profile-photo fig-alt="Artūras Juodis"}
+
+::: {.profile-name}
+Artūras Juodis
+:::
+
+::: {.profile-affil}
+Associate Professor of Econometrics<br>
+Amsterdam School of Economics<br>
+University of Amsterdam
+:::
+
+::: {.profile-icons}
+<a href="mailto:a.juodis@uva.nl" title="Email"><i class="bi bi-envelope"></i></a>
+[<i class="bi bi-file-earmark-text"></i>](cv.qmd){title="CV"}
+<a href="https://scholar.google.com/citations?user=UoUYyFkAAAAJ" title="Google Scholar"><i class="bi bi-google"></i></a>
+<a href="https://www.uva.nl/profiel/a.juodis" title="UvA profile"><i class="bi bi-building"></i></a>
+<a href="https://ideas.repec.org/e/pju116.html" title="RePEc/IDEAS"><i class="bi bi-journal-text"></i></a>
+<a href="https://tinbergen.nl/person/636/arturas-juodis" title="Tinbergen Institute"><i class="bi bi-mortarboard"></i></a>
+:::
+
+:::

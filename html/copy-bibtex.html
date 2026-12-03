@@ -1,0 +1,24 @@
+<script>
+// Toggle the Abstract / Cite panels under each paper, and copy BibTeX to the clipboard.
+document.addEventListener("click", function (e) {
+  const toggle = e.target.closest(".paper-toggle");
+  if (toggle) {
+    e.preventDefault();
+    const paper = toggle.closest(".paper");
+    const panel = paper.querySelector('[data-panel="' + toggle.dataset.target + '"]');
+    if (panel) {
+      panel.hidden = !panel.hidden;
+      toggle.classList.toggle("active", !panel.hidden);
+    }
+    return;
+  }
+  const btn = e.target.closest(".copy-bibtex");
+  if (btn) {
+    const code = btn.parentElement.querySelector(".bib-code").innerText;
+    const done = () => { btn.textContent = "Copied"; setTimeout(() => (btn.textContent = "Copy"), 1500); };
+    if (navigator.clipboard) {
+      navigator.clipboard.writeText(code).then(done).catch(() => {});
+    }
+  }
+});
+</script>

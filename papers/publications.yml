@@ -1,0 +1,248 @@
+# Publications, newest first. `authors`, `year` and `journal` together switch on the "Cite" (BibTeX) toggle.
+# `details` is the text printed after the journal name.
+
+- title: "Five Lessons for Applied Researchers from Twenty Years of Common Correlated Effects Estimation"
+  path: https://doi.org/10.1016/j.jeconom.2025.106120
+  coauthors: "S. Reese"
+  journal: "Journal of Econometrics"
+  details: "253, 2026"
+  authors: "Juodis, A. and Reese, S."
+  year: 2026
+  volume: 253
+  doi: 10.1016/j.jeconom.2025.106120
+
+- title: "This Shock is Different: Estimation and Inference in Misspecified Two-Way Fixed Effects Regressions"
+  path: https://www.cambridge.org/core/journals/econometric-theory/article/this-shock-is-different-estimation-and-inference-in-misspecified-twoway-fixed-effects-panel-regressions/44CBD6E3DA68A63F8D76E17506C641EF
+  journal: "Econometric Theory"
+  details: "42(4), 869–902, 2026"
+  authors: "Juodis, A."
+  year: 2026
+  volume: 42
+  number: 4
+  pages: "869--902"
+  doi: 10.1017/S026646662510008X
+
+- title: "On the Use of Synthetic Difference-in-differences Approach with (-out) Covariates: The Case Study of Brexit Referendum"
+  path: https://www.tandfonline.com/doi/full/10.1080/07474938.2025.2530649
+  coauthors: "E. de Brabander and G. Szini"
+  journal: "Econometric Reviews"
+  details: "44(10), 1617–1646, 2025"
+  authors: "de Brabander, E. and Juodis, A. and Szini, G."
+  year: 2025
+  volume: 44
+  number: 10
+  pages: "1617--1646"
+  doi: 10.1080/07474938.2025.2530649
+
+- title: "Uniform Inference in Linear Error-in-variables Models: Divide-and-Conquer"
+  path: https://www.tandfonline.com/doi/pdf/10.1080/07474938.2024.2417166
+  coauthors: "T. Boot"
+  journal: "Econometric Reviews"
+  details: "44(3), 335–355, 2025"
+  authors: "Boot, T. and Juodis, A."
+  year: 2025
+  volume: 44
+  number: 3
+  pages: "335--355"
+  doi: 10.1080/07474938.2024.2417166
+
+- title: "New Results on Asymptotic Properties of Likelihood Estimators with Persistent Data for Small and Large T"
+  path: https://link.springer.com/article/10.1007/s13209-023-00286-y
+  coauthors: "V. Sarafidis"
+  journal: "SERIEs"
+  details: "14(3–4), 435–461, 2023"
+  authors: "Juodis, A. and Sarafidis, V."
+  year: 2023
+  volume: 14
+  number: "3--4"
+  pages: "435--461"
+  doi: 10.1007/s13209-023-00286-y
+
+- title: "Quantifying Noise in Survey Expectations"
+  path: https://www.econometricsociety.org/publications/quantitative-economics/2023/05/01/Quantifying-Noise-in-Survey-Expectations/file/quan200274.pdf
+  coauthors: "S. Kučinskas"
+  journal: "Quantitative Economics"
+  details: "14(2), 609–650, 2023"
+  authors: "Juodis, A. and Ku{\\v{c}}inskas, S."
+  year: 2023
+  volume: 14
+  number: 2
+  pages: "609--650"
+
+- title: "Improved Tests for Granger Non-Causality in Panel Data"
+  path: https://mpra.ub.uni-muenchen.de/114231/1/MPRA_paper_114231.pdf
+  coauthors: "J. Xiao, Y. Karavias, V. Sarafidis and J. Ditzen"
+  journal: "Stata Journal"
+  details: "23(1), 230–242, 2023"
+  authors: "Xiao, J. and Karavias, Y. and Juodis, A. and Sarafidis, V. and Ditzen, J."
+  year: 2023
+  volume: 23
+  number: 1
+  pages: "230--242"
+  doi: 10.1177/1536867X231162034
+
+- title: "A Regularization Approach to Common Correlated Effects Estimation"
+  path: https://doi.org/10.1002/jae.2899
+  journal: "Journal of Applied Econometrics"
+  details: "37(4), 788–810, 2022"
+  authors: "Juodis, A."
+  year: 2022
+  volume: 37
+  number: 4
+  pages: "788--810"
+  doi: 10.1002/jae.2899
+
+- title: "The Incidental Parameters Problem in Testing for Remaining Cross-section Correlation"
+  path: https://doi.org/10.1080/07350015.2021.1906687
+  coauthors: "S. Reese"
+  journal: "Journal of Business and Economic Statistics"
+  details: "40(3), 1191–1203, 2022"
+  authors: "Juodis, A. and Reese, S."
+  year: 2022
+  volume: 40
+  number: 3
+  pages: "1191--1203"
+  doi: 10.1080/07350015.2021.1906687
+
+- title: "An Incidental Parameters Free Inference Approach for Panels with Common Shocks"
+  path: https://doi.org/10.1016/j.jeconom.2021.03.011
+  coauthors: "V. Sarafidis"
+  journal: "Journal of Econometrics"
+  details: "229(1), 19–54, 2022"
+  authors: "Juodis, A. and Sarafidis, V."
+  year: 2022
+  volume: 229
+  number: 1
+  pages: "19--54"
+  doi: 10.1016/j.jeconom.2021.03.011
+
+- title: "Backward Mean Transformation in Panel Data with Predetermined Regressors"
+  path: https://www.emerald.com/insight/publication/doi/10.1108/S0731-9053202143B
+  journal: "Advances in Econometrics"
+  details: "43B (Essays in Honor of M. Hashem Pesaran), 2022. Not open access"
+
+- title: "A Linear Estimator for Factor-Augmented Fixed-T Panels with Endogenous Regressors"
+  path: https://doi.org/10.1080/07350015.2020.1766469
+  coauthors: "V. Sarafidis"
+  journal: "Journal of Business and Economic Statistics"
+  details: "40(1), 1–15, 2022"
+  authors: "Juodis, A. and Sarafidis, V."
+  year: 2022
+  volume: 40
+  number: 1
+  pages: "1--15"
+  doi: 10.1080/07350015.2020.1766469
+
+- title: "Backward Mean Transformation in Unit Root Panel Data Models"
+  path: https://doi.org/10.1016/j.econlet.2021.109780
+  coauthors: "R. Poldermans"
+  journal: "Economics Letters"
+  details: "201, 109780, 2021"
+  authors: "Juodis, A. and Poldermans, R."
+  year: 2021
+  volume: 201
+  pages: "109780"
+  doi: 10.1016/j.econlet.2021.109780
+
+- title: "A Homogeneous Approach to Testing for Granger Non-Causality in Heterogeneous Panels"
+  path: https://link.springer.com/article/10.1007/s00181-020-01970-9
+  coauthors: "Y. Karavias and V. Sarafidis"
+  journal: "Empirical Economics"
+  details: "60(1), 93–112, 2021"
+  authors: "Juodis, A. and Karavias, Y. and Sarafidis, V."
+  year: 2021
+  volume: 60
+  number: 1
+  pages: "93--112"
+  doi: 10.1007/s00181-020-01970-9
+
+- title: "On the Robustness of the Pooled CCE Estimator"
+  path: https://doi.org/10.1016/j.jeconom.2020.06.002
+  coauthors: "H. Karabiyik and J. Westerlund"
+  journal: "Journal of Econometrics"
+  details: "220(2), 325–348, 2021"
+  authors: "Juodis, A. and Karabiyik, H. and Westerlund, J."
+  year: 2021
+  volume: 220
+  number: 2
+  pages: "325--348"
+  doi: 10.1016/j.jeconom.2020.06.002
+
+- title: "Optimal Panel Unit Root Testing with Covariates"
+  path: https://doi.org/10.1111/ectj.12118
+  coauthors: "J. Westerlund"
+  journal: "Econometrics Journal"
+  details: "22(1), 57–72, 2019. Denis Sargan Econometrics Prize 2019"
+  authors: "Juodis, A. and Westerlund, J."
+  year: 2019
+  volume: 22
+  number: 1
+  pages: "57--72"
+  doi: 10.1111/ectj.12118
+
+- title: "Rank Based Cointegration Testing for Dynamic Panels with Fixed T"
+  path: https://link.springer.com/article/10.1007/s00181-017-1304-8
+  journal: "Empirical Economics"
+  details: "55(2), 349–389, 2018"
+  authors: "Juodis, A."
+  year: 2018
+  volume: 55
+  number: 2
+  pages: "349--389"
+  doi: 10.1007/s00181-017-1304-8
+
+- title: "Pseudo Panel Data Models with Cohort Interactive Effects"
+  path: http://amstat.tandfonline.com/doi/full/10.1080/07350015.2015.1137759
+  journal: "Journal of Business and Economic Statistics"
+  details: "36(1), 47–61, 2018. Not open access"
+  authors: "Juodis, A."
+  year: 2018
+  volume: 36
+  number: 1
+  pages: "47--61"
+  doi: 10.1080/07350015.2015.1137759
+
+- title: "Fixed T Dynamic Panel Data Estimators with Multi-Factor Errors"
+  path: http://www.tandfonline.com/doi/full/10.1080/00927872.2016.1178875
+  coauthors: "V. Sarafidis"
+  journal: "Econometric Reviews"
+  details: "37(8), 893–929, 2018"
+  authors: "Juodis, A. and Sarafidis, V."
+  year: 2018
+  volume: 37
+  number: 8
+  pages: "893--929"
+
+- title: "First Difference Transformation in Panel VAR Models: Robustness, Estimation and Inference"
+  path: http://dx.doi.org/10.1080/07474938.2016.1139559
+  journal: "Econometric Reviews"
+  details: "37(6), 650–693, 2018"
+  authors: "Juodis, A."
+  year: 2018
+  volume: 37
+  number: 6
+  pages: "650--693"
+  doi: 10.1080/07474938.2016.1139559
+
+- title: "On Maximum Likelihood Estimation of Dynamic Panel Data Models"
+  path: http://onlinelibrary.wiley.com/wol1/doi/10.1111/obes.12156/abstract
+  coauthors: "M. Bun and M. Carree"
+  journal: "Oxford Bulletin of Economics and Statistics"
+  details: "79(4), 463–494, 2017. Not open access"
+  authors: "Bun, M. and Carree, M. and Juodis, A."
+  year: 2017
+  volume: 79
+  number: 4
+  pages: "463--494"
+  doi: 10.1111/obes.12156
+
+- title: "A Note on Bias-corrected Estimation in Dynamic Panel Data Models"
+  path: http://dx.doi.org/10.1016/j.econlet.2012.12.013
+  journal: "Economics Letters"
+  details: "118(3), 435–438, 2013. Not open access"
+  authors: "Juodis, A."
+  year: 2013
+  volume: 118
+  number: 3
+  pages: "435--438"
+  doi: 10.1016/j.econlet.2012.12.013

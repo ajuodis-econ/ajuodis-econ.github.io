@@ -1,0 +1,54 @@
+---
+pagetitle: "CV | Artūras Juodis"
+---
+
+::: {.grid .stack-grid}
+
+{{< include _profile-sidebar.qmd >}}
+
+::: {.g-col-12 .g-col-md-8 .main-col}
+
+# Curriculum Vitae
+
+<a class="btn btn-primary cv-button" href="files/juodis_cv.pdf"><i class="bi bi-file-earmark-pdf"></i> Full CV (PDF)</a>
+
+## Research interests
+
+- **Primary:** panel data, cross-sectional dependence, misspecification
+- **Secondary:** regularization, weak identification, quantile and distributional regressions
+
+## Academic positions
+
+- **2023–** Tenured Associate Professor, Amsterdam School of Economics, University of Amsterdam
+- **2020–2023** Assistant Professor (tenure track), Amsterdam School of Economics, University of Amsterdam
+- **2016–2020** Assistant Professor (tenure track), Faculty of Economics and Business, University of Groningen
+- Research Fellow, Tinbergen Institute
+
+## Education
+
+- **2011–2015** PhD in Economics, University of Amsterdam and Tinbergen Institute\
+  Thesis: *Essays in Panel Data Modelling*. Supervisors: H.P. Boswijk and M.J.G. Bun
+- **2010–2012** Research Master in Economics (cum laude), VU University Amsterdam and Tinbergen Institute
+- **2006–2010** BSc in Economics, Vilnius University
+
+## Research grants
+
+- **2025–2030** NWO Vidi grant (€850,000)
+- **2018–2022** NWO Veni grant (€250,000)
+
+## Awards
+
+- **2023** Vladas Jurgutis Award (Bank of Lithuania), for "Quantifying Noise in Survey Expectations" with S. Kučinskas
+- **2019** Denis Sargan Econometrics Prize, for the best article in *The Econometrics Journal* by a researcher within five years of the PhD
+- **2019** SOM Outstanding Junior Researcher Award, University of Groningen
+- **2017** Bank of Lithuania Award for the Best PhD Thesis 2015–2017
+- **2016** Joop Hartog Award for the Best PhD Thesis 2014–2015
+- **2015** NESG Best Poster Award, Maastricht
+
+## Research visits
+
+University of Wisconsin–Madison (2025), University of Oxford (2022, 2025), ETH Zurich (2019), University College London (2019), Monash University (2014, 2017, 2018), Bank of Lithuania (2018), University of Southern California (2017), Lund University (2015, 2017)
+
+:::
+
+:::

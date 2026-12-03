@@ -1,0 +1,62 @@
+---
+pagetitle: "Artūras Juodis"
+listing:
+  - id: working
+    contents: papers/working.yml
+    template: _paper.ejs
+    sort: false
+  - id: wip
+    contents: papers/wip.yml
+    template: _paper.ejs
+    sort: false
+  - id: publications
+    contents: papers/publications.yml
+    template: _paper.ejs
+    sort: false
+  - id: other
+    contents: papers/other.yml
+    template: _paper.ejs
+    sort: false
+---
+
+::: {.grid .stack-grid}
+
+{{< include _profile-sidebar.qmd >}}
+
+::: {.g-col-12 .g-col-md-8 .main-col}
+
+I am an Associate Professor of Econometrics at the [Amsterdam School of Economics](https://www.uva.nl/en/about-the-uva/organisation/faculties/amsterdam-school-of-economics/amsterdam-school-of-economics.html), University of Amsterdam, and a Research Fellow at the [Tinbergen Institute](https://tinbergen.nl). My research is in econometric theory, mostly on panel data models (both genuine and pseudo panels), cross-sectional dependence, identification and misspecification. My [CV](files/juodis_cv.pdf) is here, and I can be reached by [email](mailto:a.juodis@uva.nl).
+
+::: {.news}
+- Associate Editor, *Journal of Business and Economic Statistics* (since 2022)
+- Coordinator of the International Panel Data Conferences (since 2025): [IPDC 2027](https://ipdc2027.unican.es/) in Santander, Spain, and IPDC 2028 in Lugano, Switzerland
+- Co-organizer of the annual [UvA–KU Leuven panel data econometrics workshop](https://sites.google.com/view/uva-kul-workshop-panel) (since 2026)
+:::
+
+# Research
+
+## Working Papers
+
+::: {#working}
+:::
+
+## Work in Progress
+
+::: {#wip}
+:::
+
+## Publications
+
+Almost all of my publications are open access.
+
+::: {#publications}
+:::
+
+## Other Papers
+
+::: {#other}
+:::
+
+:::
+
+:::

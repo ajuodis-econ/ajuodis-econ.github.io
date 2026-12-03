@@ -1,0 +1,39 @@
+---
+pagetitle: "Service | Artūras Juodis"
+---
+
+::: {.grid .stack-grid}
+
+{{< include _profile-sidebar.qmd >}}
+
+::: {.g-col-12 .g-col-md-8 .main-col}
+
+# Service
+
+## Editorial
+
+- Associate Editor, *Journal of Business and Economic Statistics*, 2022–
+
+## Conferences and workshops
+
+- Coordinator of the International Panel Data Conferences (IPDC), 2025–
+  - [IPDC 2027](https://ipdc2027.unican.es/), Santander, Spain
+  - IPDC 2028, Lugano, Switzerland
+- Co-organizer of the annual [UvA–KU Leuven panel data econometrics workshop](https://sites.google.com/view/uva-kul-workshop-panel), 2026–
+- Scientific committee member: International Panel Data Conference (2019–) and European Economic Association Annual Meeting (2020–)
+- Co-organizer of the International Panel Data Conferences in 2019, 2021 (virtual) and 2023
+- Co-organizer of the Amsterdam Panel Data Workshops in 2019, 2021 and 2022
+
+## Committees
+
+- Grant selection committee, Dutch Research Council (NWO), 2024
+- Award committee, Bank of Lithuania Vladas Jurgutis Award and Award for Best Dissertation in Economics, 2020–2022
+- PhD committees at the University of Groningen, Tilburg University and the University of Amsterdam
+
+## Refereeing
+
+Econometrica, Journal of Political Economy, Review of Economic Studies, Review of Economics and Statistics, Journal of Business and Economic Statistics, Journal of Econometrics, Quantitative Economics, Journal of Applied Econometrics, Econometric Theory, Econometrics Journal, and many other journals ([full list in CV](files/juodis_cv.pdf)).
+
+:::
+
+:::

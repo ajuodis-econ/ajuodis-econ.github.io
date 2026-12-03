@@ -1,0 +1,15 @@
+- title: "Iterative Bias Correction Procedures Revisited: A Small Scale Monte Carlo Study"
+  path: http://ase.uva.nl/binaries/content/assets/subsites/amsterdam-school-of-economics/research/uva-econometrics/dp-2015/1502.pdf
+  status: "Permanent working paper"
+  journal: "UvA-Econometrics Working Papers"
+  details: "15-02, 2015"
+  links:
+    - text: PDF
+      href: http://ase.uva.nl/binaries/content/assets/subsites/amsterdam-school-of-economics/research/uva-econometrics/dp-2015/1502.pdf
+
+- title: "On the Relative Merits of Bias Correction Methods in Panel VAR Models"
+  path: http://arturas.economists.lt/Juodis_Mphil.pdf
+  status: "MPhil thesis, Tinbergen Institute. Parts of it were later used in “First Difference Transformation in Panel VAR Models”, “Rank Based Cointegration Testing for Dynamic Panels with Fixed T” and “A Note on Bias-corrected Estimation in Dynamic Panel Data Models”"
+  links:
+    - text: PDF
+      href: http://arturas.economists.lt/Juodis_Mphil.pdf

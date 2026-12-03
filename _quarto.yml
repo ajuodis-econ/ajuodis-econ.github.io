@@ -1,0 +1,56 @@
+# Site settings, based on Marvin Schmitt's Quarto website template
+# (https://github.com/marvinschmitt/quarto-website-template),
+# laid out like Steve Mello's site (https://mello.github.io).
+
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - files/juodis_cv.pdf
+
+website:
+  title: "Artūras Juodis"
+  description: "Associate Professor of Econometrics, University of Amsterdam"
+  site-url: https://ajuodis-econ.github.io
+  favicon: img/favicon.svg
+  image: img/profile.jpg
+
+  search: false
+
+  navbar:
+    pinned: true
+    left:
+      - text: "Research"
+        href: index.qmd
+      - text: "Teaching"
+        href: teaching.qmd
+      - text: "Service"
+        href: service.qmd
+      - text: "CV"
+        href: cv.qmd
+
+  page-footer:
+    left: |
+      <span class="faux-block">&#169; 2026 Artūras Juodis</span>
+    center: |
+      <span class="faux-block">Built with <a href="https://quarto.org">Quarto</a> using <a href="https://github.com/marvinschmitt/quarto-website-template">Marvin Schmitt's template</a></span>
+    right: |
+      <span class="faux-block footer-icons">
+        <a href="mailto:a.juodis@uva.nl" aria-label="Email"><i class="bi bi-envelope"></i></a>
+        <a href="/files/juodis_cv.pdf" aria-label="CV"><i class="bi bi-file-earmark-text"></i></a>
+        <a href="https://scholar.google.com/citations?user=UoUYyFkAAAAJ" aria-label="Google Scholar"><i class="bi bi-google"></i></a>
+        <a href="https://www.uva.nl/profiel/a.juodis" aria-label="UvA profile"><i class="bi bi-building"></i></a>
+        <a href="https://ideas.repec.org/e/pju116.html" aria-label="RePEc"><i class="bi bi-journal-text"></i></a>
+      </span>
+
+format:
+  html:
+    fontsize: 1.1em
+    theme:
+      - pulse
+      - html/styles.scss
+    toc: false
+    anchor-sections: false
+    link-external-newwindow: true
+    footnotes-hover: true
+    include-after-body: html/copy-bibtex.html
