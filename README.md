@@ -17,7 +17,7 @@ To preview locally: install Quarto, then run `quarto preview` in this folder.
 | What | File |
 |---|---|
 | Name, title, photo, icon links (sidebar on every page) | `_profile-sidebar.qmd` |
-| Home page: intro, highlights, working papers, 5 most recent publications | `index.qmd` |
+| Home page: intro, highlights, working papers, 5 most recent publications, talks | `index.qmd` |
 | Research page: all paper lists | `research.qmd` |
 | Working papers / work in progress / publications / other | `papers/*.yml` |
 | How a paper entry looks | `_paper.ejs` |
@@ -43,3 +43,5 @@ All colours are set in the block at the top of `html/styles.scss`. Copy one row 
 | D. Charcoal bar + UvA red accents | `#BC0031` | `#2B2B2B` | `#FFFFFF` | `#faf2f4` |
 | E. Minimal white bar + navy | `#1F4E79` | `#FFFFFF` | `#222222` | `#f2f5f9` |
 | F. Teal (Marvin Schmitt's default) | `#1A7F86` | `#1A7F86` | `#FFFFFF` | `#edf6f7` |
+
+- **Add a scheduled talk:** in `index.qmd`, under `# Talks`, uncomment the `## Upcoming` example and add one line per talk.
