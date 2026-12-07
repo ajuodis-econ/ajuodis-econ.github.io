@@ -37,8 +37,6 @@ website:
         <a href="mailto:a.juodis@uva.nl" aria-label="Email"><i class="bi bi-envelope"></i></a>
         <a href="/files/juodis_cv.pdf" aria-label="CV"><i class="bi bi-file-earmark-text"></i></a>
         <a href="https://scholar.google.com/citations?user=UoUYyFkAAAAJ" aria-label="Google Scholar"><i class="bi bi-google"></i></a>
-        <a href="https://www.uva.nl/profiel/a.juodis" aria-label="UvA profile"><i class="bi bi-building"></i></a>
-        <a href="https://ideas.repec.org/e/pju116.html" aria-label="RePEc"><i class="bi bi-journal-text"></i></a>
       </span>
 
 format:
