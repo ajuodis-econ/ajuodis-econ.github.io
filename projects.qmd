@@ -37,6 +37,10 @@ NWO Vidi grant · 2025–2030 · [Project page at NWO](https://www.nwo.nl/en/pro
 
 In the social sciences, a gap exists between complex dynamic models and the practical limitations imposed by commonly used econometric and statistical tools, making it challenging to translate theoretical predictions into verifiable questions using real-world data. This project aims to develop a novel methodological framework to enhance interpretability and transparency in dynamic models and statistical procedures. Results will consist of innovative mathematical and statistical tools facilitating the generation of sound, statistically grounded conclusions from economic predictions. The project will advance knowledge frontiers in econometrics, empirical economics, and finance, ultimately enhancing data-driven policy making.
 
+::: {.project-team}
+**PhD student:** [Sander Tromp](https://www.uva.nl/en/profile/s.tromp2)
+:::
+
 ### Main Outputs
 
 ::: {#vidi-outputs}
