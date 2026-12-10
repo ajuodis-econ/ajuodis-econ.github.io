@@ -37,7 +37,7 @@ NWO Vidi grant · 2025–2030 · [Project page at NWO](https://www.nwo.nl/en/pro
 
 In the social sciences, a gap exists between complex dynamic models and the practical limitations imposed by commonly used econometric and statistical tools, making it challenging to translate theoretical predictions into verifiable questions using real-world data. This project aims to develop a novel methodological framework to enhance interpretability and transparency in dynamic models and statistical procedures. Results will consist of innovative mathematical and statistical tools facilitating the generation of sound, statistically grounded conclusions from economic predictions. The project will advance knowledge frontiers in econometrics, empirical economics, and finance, ultimately enhancing data-driven policy making.
 
-### Outputs
+### Main Outputs
 
 ::: {#vidi-outputs}
 :::
@@ -50,7 +50,7 @@ NWO Veni grant · 2018–2023 · [Project page at NWO](https://www.nwo.nl/en/pro
 
 Much of economic data at individual and country level is observed over time. To properly describe the co-movements of economic units over time, common shocks and trends have to be accounted for. This project investigates the impact of common shocks in misspecified panel data models.
 
-### Outputs
+### Main Outputs
 
 ::: {#veni-outputs}
 :::

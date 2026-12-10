@@ -12,6 +12,7 @@
   doi: 10.1016/j.jeconom.2025.106120
 
 - title: "This Shock is Different: Estimation and Inference in Misspecified Two-Way Fixed Effects Regressions"
+  grant: veni
   path: https://www.cambridge.org/core/journals/econometric-theory/article/this-shock-is-different-estimation-and-inference-in-misspecified-twoway-fixed-effects-panel-regressions/44CBD6E3DA68A63F8D76E17506C641EF
   journal: "Econometric Theory"
   details: "42(4), 869–902, 2026"
@@ -59,6 +60,7 @@
   doi: 10.1007/s13209-023-00286-y
 
 - title: "Quantifying Noise in Survey Expectations"
+  grant: veni
   path: https://www.econometricsociety.org/publications/quantitative-economics/2023/05/01/Quantifying-Noise-in-Survey-Expectations/file/quan200274.pdf
   coauthors: "S. Kučinskas"
   journal: "Quantitative Economics"
@@ -125,7 +127,6 @@
   details: "43B (Essays in Honor of M. Hashem Pesaran), 2022. Not open access"
 
 - title: "A Linear Estimator for Factor-Augmented Fixed-T Panels with Endogenous Regressors"
-  grant: veni
   path: https://doi.org/10.1080/07350015.2020.1766469
   coauthors: "V. Sarafidis"
   journal: "Journal of Business and Economic Statistics"
@@ -161,7 +162,6 @@
   doi: 10.1007/s00181-020-01970-9
 
 - title: "On the Robustness of the Pooled CCE Estimator"
-  grant: veni
   path: https://doi.org/10.1016/j.jeconom.2020.06.002
   coauthors: "H. Karabiyik and J. Westerlund"
   journal: "Journal of Econometrics"
