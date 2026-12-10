@@ -42,7 +42,7 @@ In the social sciences, a gap exists between complex dynamic models and the prac
 ::: {#vidi-outputs}
 :::
 
-## We do not live in a bubble: economic shocks in misspecified panel data models (€249,940)
+## We do not live in a bubble: economic shocks in misspecified panel data models (€250,000)
 
 ::: {.project-meta}
 NWO Veni grant · 2018–2023 · [Project page at NWO](https://www.nwo.nl/en/projects/451-17-002)
