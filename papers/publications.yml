@@ -2,6 +2,7 @@
 # `details` is the text printed after the journal name.
 
 - title: "Five Lessons for Applied Researchers from Twenty Years of Common Correlated Effects Estimation"
+  grant: vidi
   path: https://doi.org/10.1016/j.jeconom.2025.106120
   coauthors: "S. Reese"
   journal: "Journal of Econometrics"

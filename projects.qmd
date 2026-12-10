@@ -3,8 +3,8 @@ pagetitle: "Projects | Artūras Juodis"
 listing:
   - id: vidi-outputs
     contents:
-      - papers/working.yml
       - papers/publications.yml
+      - papers/working.yml
     template: _paper.ejs
     sort: false
     include:
