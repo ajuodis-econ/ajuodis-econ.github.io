@@ -140,6 +140,10 @@ $headings-font-weight: 600;
 
 .talks li { margin-bottom: .35rem; }
 
+.project-meta { color: $gray-text; font-size: .95rem; margin: -.4rem 0 .8rem 0; }
+.main-col h2 + .project-meta { margin-top: .2rem; }
+.main-col h3 { font-size: 1.05rem; font-weight: 600; margin-top: 1.2rem; }
+
 .cv-button { margin: .5rem 0 1rem 0; }
 
 // Footer (from Marvin Schmitt's template)

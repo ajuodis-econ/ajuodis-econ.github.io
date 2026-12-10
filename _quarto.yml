@@ -22,6 +22,8 @@ website:
     left:
       - text: "Research"
         href: research.qmd
+      - text: "Projects"
+        href: projects.qmd
       - text: "Service"
         href: service.qmd
       - text: "CV"

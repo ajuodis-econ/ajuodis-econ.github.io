@@ -23,6 +23,7 @@ To preview locally: install Quarto, then run `quarto preview` in this folder.
 | How a paper entry looks | `_paper.ejs` |
 | Colours, fonts, spacing | `html/styles.scss` |
 | Navbar, footer, site settings | `_quarto.yml` |
+| Projects page (grants) | `projects.qmd` |
 | Service and CV pages | `service.qmd`, `cv.qmd` |
 
 ## Common edits
@@ -45,3 +46,4 @@ All colours are set in the block at the top of `html/styles.scss`. Copy one row 
 | F. Teal (Marvin Schmitt's default) | `#1A7F86` | `#1A7F86` | `#FFFFFF` | `#edf6f7` |
 
 - **Upcoming talks:** edit the list under `# Upcoming Talks` in `index.qmd`; remove talks once they've taken place.
+- **Grant outputs (Projects page):** add `grant: vidi` or `grant: veni` to a paper in `papers/*.yml`. Each grant shows up to 5 such papers, in file order (working papers first).

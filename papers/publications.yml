@@ -82,6 +82,7 @@
   doi: 10.1177/1536867X231162034
 
 - title: "A Regularization Approach to Common Correlated Effects Estimation"
+  grant: veni
   path: https://doi.org/10.1002/jae.2899
   journal: "Journal of Applied Econometrics"
   details: "37(4), 788–810, 2022"
@@ -93,6 +94,7 @@
   doi: 10.1002/jae.2899
 
 - title: "The Incidental Parameters Problem in Testing for Remaining Cross-section Correlation"
+  grant: veni
   path: https://doi.org/10.1080/07350015.2021.1906687
   coauthors: "S. Reese"
   journal: "Journal of Business and Economic Statistics"
@@ -105,6 +107,7 @@
   doi: 10.1080/07350015.2021.1906687
 
 - title: "An Incidental Parameters Free Inference Approach for Panels with Common Shocks"
+  grant: veni
   path: https://doi.org/10.1016/j.jeconom.2021.03.011
   coauthors: "V. Sarafidis"
   journal: "Journal of Econometrics"
@@ -122,6 +125,7 @@
   details: "43B (Essays in Honor of M. Hashem Pesaran), 2022. Not open access"
 
 - title: "A Linear Estimator for Factor-Augmented Fixed-T Panels with Endogenous Regressors"
+  grant: veni
   path: https://doi.org/10.1080/07350015.2020.1766469
   coauthors: "V. Sarafidis"
   journal: "Journal of Business and Economic Statistics"
@@ -157,6 +161,7 @@
   doi: 10.1007/s00181-020-01970-9
 
 - title: "On the Robustness of the Pooled CCE Estimator"
+  grant: veni
   path: https://doi.org/10.1016/j.jeconom.2020.06.002
   coauthors: "H. Karabiyik and J. Westerlund"
   journal: "Journal of Econometrics"

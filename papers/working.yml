@@ -3,6 +3,7 @@
 # To show an abstract, paste it into `abstract:` and an "Abstract" toggle appears.
 
 - title: "Factor-Augmented Panel Regressions and Variance-Weighted Treatment Effects"
+  grant: vidi
   path: https://arxiv.org/abs/2604.18078
   coauthors: "M. Weidner"
   status: "Revise and resubmit"
@@ -12,6 +13,7 @@
       href: https://arxiv.org/abs/2604.18078
 
 - title: "Bootstrap Inference for Dynamic Panel Data Models with Common Correlated Effects"
+  grant: vidi
   path: https://arxiv.org/abs/2609.31442
   coauthors: "O. Stauskas and S. Tromp"
   status: "Submitted"
@@ -20,6 +22,7 @@
       href: https://arxiv.org/abs/2609.31442
 
 - title: "Almost Uniform Bias Correction for Persistent Panel Local Projections"
+  grant: vidi
   path: https://arxiv.org/abs/2610.26427
   coauthors: "G. Dhaene"
   links:
@@ -27,6 +30,7 @@
       href: https://arxiv.org/abs/2610.26427
 
 - title: "Testing for Peer Effects in Short Panels Without Identifying the Network Structure"
+  grant: vidi
   path: https://arxiv.org/abs/2610.31106
   coauthors: "T. Boot"
   status: "Submitted"

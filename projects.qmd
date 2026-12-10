@@ -1,0 +1,60 @@
+---
+pagetitle: "Projects | Artūras Juodis"
+listing:
+  - id: vidi-outputs
+    contents:
+      - papers/working.yml
+      - papers/publications.yml
+    template: _paper.ejs
+    sort: false
+    include:
+      grant: vidi
+    max-items: 5
+  - id: veni-outputs
+    contents:
+      - papers/working.yml
+      - papers/publications.yml
+    template: _paper.ejs
+    sort: false
+    include:
+      grant: veni
+    max-items: 5
+---
+
+::: {.grid .stack-grid}
+
+{{< include _profile-sidebar.qmd >}}
+
+::: {.g-col-12 .g-col-md-8 .main-col}
+
+# Projects
+
+## Bridging the gap between econometric analysis and dynamic economic models with public and private information (€850,000)
+
+::: {.project-meta}
+NWO Vidi grant · 2025–2030 · [Project page at NWO](https://www.nwo.nl/en/projects/fxtxk13910)
+:::
+
+In the social sciences, a gap exists between complex dynamic models and the practical limitations imposed by commonly used econometric and statistical tools, making it challenging to translate theoretical predictions into verifiable questions using real-world data. This project aims to develop a novel methodological framework to enhance interpretability and transparency in dynamic models and statistical procedures. Results will consist of innovative mathematical and statistical tools facilitating the generation of sound, statistically grounded conclusions from economic predictions. The project will advance knowledge frontiers in econometrics, empirical economics, and finance, ultimately enhancing data-driven policy making.
+
+### Outputs
+
+::: {#vidi-outputs}
+:::
+
+## We do not live in a bubble: economic shocks in misspecified panel data models (€249,940)
+
+::: {.project-meta}
+NWO Veni grant · 2018–2023 · [Project page at NWO](https://www.nwo.nl/en/projects/451-17-002)
+:::
+
+Much of economic data at individual and country level is observed over time. To properly describe the co-movements of economic units over time, common shocks and trends have to be accounted for. This project investigates the impact of common shocks in misspecified panel data models.
+
+### Outputs
+
+::: {#veni-outputs}
+:::
+
+:::
+
+:::
