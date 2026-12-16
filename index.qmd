@@ -27,6 +27,12 @@ I am an Associate Professor of Econometrics at the [Amsterdam School of Economic
 - Co-organizer of the annual [UvA–KU Leuven panel data econometrics workshop](https://sites.google.com/view/uva-kul-workshop-panel) (since 2026)
 :::
 
+# Summer School
+
+::: {.talks}
+- [Modern Panel Data Econometrics](https://tinbergen.nl/modern-panel-data-econometrics)
+:::
+
 # Upcoming Talks
 
 ::: {.talks}
