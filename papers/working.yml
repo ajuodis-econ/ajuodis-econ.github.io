@@ -34,7 +34,8 @@
   grant: vidi
   path: https://arxiv.org/abs/2610.31106
   coauthors: "T. Boot"
-  status: "Submitted"
+  status: "Revise and resubmit"
+  journal: "Econometric Reviews"
   links:
     - text: arXiv
       href: https://arxiv.org/abs/2610.31106
